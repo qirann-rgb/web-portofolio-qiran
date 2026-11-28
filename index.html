@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qiran | Portofolio</title>
+  <meta name="description" content="Website profil pribadi Qirani Siti Tri Hartini (Qiran)">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Simbol apel (dipakai berulang untuk hiasan) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="apple" viewBox="0 0 100 100">
+        <path d="M50 32C40 21 12 26 12 57C12 80 30 95 43 95C47 95 49 93 50 93C51 93 53 95 57 95C70 95 88 80 88 57C88 26 60 21 50 32Z" fill="#ef3b4f"/>
+        <path d="M50 32C50 24 52 15 58 8" fill="none" stroke="#1b2370" stroke-width="5" stroke-linecap="round"/>
+        <path d="M56 22C60 8 76 6 84 12C80 26 66 30 56 22Z" fill="#2e9e4f"/>
+        <ellipse cx="30" cy="52" rx="7" ry="13" fill="#fff" opacity=".35" transform="rotate(12 30 52)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav-logo">qiran<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home">home</a>
+      <a href="#about">tentang</a>
+      <a href="#experience">prestasi</a>
+      <a href="#participation">partisi</a>
+      <a href="#memory">memory</a>
+      <a href="#contact">kontak</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <!-- ========== 1. HOME / HERO ========== -->
+    <section id="home" class="bento hero">
+
+      <div class="card lime hero-main">
+        <svg class="apple a1" viewBox="0 0 100 100" aria-hidden="true"><use href="#apple"/></svg>
+        <svg class="apple a2" viewBox="0 0 100 100" aria-hidden="true"><use href="#apple"/></svg>
+        <span class="bubble">Halo! 👋</span>
+        <h1 class="name">
+          <svg class="burst" viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="currentColor">
+              <circle cx="100" cy="100" r="46"/>
+              <polygon points="100,2 118,100 82,100"/>
+              <polygon points="100,2 118,100 82,100" transform="rotate(45 100 100)"/>
+              <polygon points="100,2 118,100 82,100" transform="rotate(90 100 100)"/>
+              <polygon points="100,2 118,100 82,100" transform="rotate(135 100 100)"/>
+              <polygon points="100,2 118,100 82,100" transform="rotate(180 100 100)"/>
+              <polygon points="100,2 118,100 82,100" transform="rotate(225 100 100)"/>
+              <polygon points="100,2 118,100 82,100" transform="rotate(270 100 100)"/>
+              <polygon points="100,2 118,100 82,100" transform="rotate(315 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(22.5 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(67.5 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(112.5 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(157.5 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(202.5 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(247.5 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(292.5 100 100)"/>
+              <polygon points="100,22 112,100 88,100" transform="rotate(337.5 100 100)"/>
+            </g>
+          </svg>
+          <span class="name-text">Qiran</span>
+        </h1>
+        <p class="tagline">Mahasiswa Sistem Informasi</p>
+        <p class="hero-note">Qirani Siti Tri Hartini &mdash; get to know me</p>
+        <div class="btn-row">
+          <a href="#experience" class="btn btn-blue">Lihat Prestasi</a>
+          <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <div class="card photo hero-photo">
+        <div class="photo-ph">FOTO</div>
+        <img src="assets/foto-profil.jpg" alt="Foto Qiran" onerror="this.remove()">
+        <span class="photo-tag">Qiran 🍎</span>
+      </div>
+
+      <div class="card blue stat reveal">
+        <strong>8</strong>
+        <span>prestasi &amp; medali</span>
+      </div>
+    </section>
+
+    <!-- ========== 2. TENTANG SAYA ========== -->
+    <section id="about" class="section">
+      <div class="sec-head">
+        <h2><span class="hl">Tentang</span> Saya <svg class="apple-inline" viewBox="0 0 100 100" aria-hidden="true"><use href="#apple"/></svg></h2>
+      </div>
+
+      <div class="bento">
+        <div class="card blue span-7 reveal">
+          <h3 class="card-title">Halo, aku <span class="lime-text">Ran</span></h3>
+          <p>Qirani Siti Tri Hartini, biasa dipanggil Qiran. Mahasiswa Sistem Informasi yang sedang belajar memadukan teknologi, manajemen, dan bisnis. Di luar kelas, aku lebih sering ada di lapangan basket.</p>
+          <ul class="info-list">
+            <li><b>Nama</b> Qirani Siti Tri Hartini</li>
+            <li><b>Panggilan</b> Qiran</li>
+            <li><b>Jurusan</b> Sistem Informasi</li>
+            <li><b>Kampus</b> Universitas Tanjungpura</li>
+          </ul>
+        </div>
+
+        <div class="card lime span-5 player reveal">
+          <svg class="apple a3" viewBox="0 0 100 100" aria-hidden="true"><use href="#apple"/></svg>
+          <p class="label">lagu favorit</p>
+          <div class="cd" aria-hidden="true"><span class="cd-hole"></span></div>
+          <h3 class="track">Secret Door</h3>
+          <p class="track-sub">Arctic Monkeys</p>
+          <div class="player-ui">
+            <button class="play-btn" id="playBtn" aria-label="Putar lagu">
+              <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+              <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+            </button>
+            <div class="progress" id="progress" aria-hidden="true"><span id="progressBar"></span></div>
+            <span class="time" id="timeText">0:00</span>
+          </div>
+          <audio id="song" src="assets/secret-door.mp3" preload="metadata"></audio>
+        </div>
+
+        <div class="card lime span-5 reveal">
+          <h3 class="card-title">Hobby</h3>
+          <div class="chips">
+            <span class="chip">🎨 Menggambar</span>
+            <span class="chip">🏀 Basket</span>
+            <span class="chip">🏃 Running</span>
+            <span class="chip">😴 Tidur</span>
+          </div>
+        </div>
+
+        <div class="card white span-7 reveal">
+          <h3 class="card-title">Sedang dipelajari</h3>
+          <ul class="tasks">
+            <li>HTML &amp; CSS dasar</li>
+            <li>Deploy website ke GitHub</li>
+            <li>Kenalan sama dunia Sistem Informasi</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. PENGALAMAN & PRESTASI ========== -->
+    <section id="experience" class="section">
+      <div class="sec-head">
+        <h2><span class="hl">Pengalaman</span> &amp; Prestasi</h2>
+        <div class="filters" id="filters">
+          <button class="fchip active" data-filter="all">Semua</button>
+          <button class="fchip" data-filter="basket">Basket</button>
+          <button class="fchip" data-filter="akademik">Akademik</button>
+        </div>
+      </div>
+
+      <div class="awards" id="awards">
+        <article class="card award a-blue reveal" data-cat="basket">
+          <div class="award-top"><span class="year">2026</span><span class="medal">🥈</span></div>
+          <h3>LTDR Event 2026</h3>
+          <p>Meraih juara 2 dalam pertandingan basket LTDR event.</p>
+        </article>
+
+        <article class="card award a-lime reveal" data-cat="basket">
+          <div class="award-top"><span class="year">2025/2026</span><span class="medal">🏆</span></div>
+          <h3>DBL Jambi</h3>
+          <p>Champions DBL Jambi.</p>
+        </article>
+
+        <article class="card award a-white reveal" data-cat="basket">
+          <div class="award-top"><span class="year">2025</span><span class="medal">🥈</span></div>
+          <h3>Kejurprov 3x3 Jambi</h3>
+          <p>Meraih medali perak dalam pertandingan basket Kejurprov.</p>
+        </article>
+
+        <article class="card award a-blue reveal" data-cat="basket">
+          <div class="award-top"><span class="year">2025</span><span class="medal">🥇</span></div>
+          <h3>Exhibition Gatsu Cup II</h3>
+          <p>Meraih juara 1 dalam pertandingan basket eksibisi Gatsu Cup II.</p>
+        </article>
+
+        <article class="card award a-lime reveal" data-cat="basket">
+          <div class="award-top"><span class="year">2025</span><span class="medal">🥇</span></div>
+          <h3>Gubernur Cup Jambi</h3>
+          <p>Meraih juara 1 dalam kompetisi basket Gubernur Cup Jambi 2025.</p>
+        </article>
+
+        <article class="card award a-white reveal" data-cat="basket">
+          <div class="award-top"><span class="year">2024</span><span class="medal">🥇</span></div>
+          <h3>KMBB Cup II Bungo</h3>
+          <p>Meraih juara 1 dalam kompetisi basket KMBB Cup II.</p>
+        </article>
+
+        <article class="card award a-blue reveal" data-cat="basket">
+          <div class="award-top"><span class="year">2024</span><span class="medal">🥇</span></div>
+          <h3>Hipmi Cup Basketball</h3>
+          <p>Meraih juara 1 dalam kompetisi basket Hipmi Cup Jambi 2024.</p>
+        </article>
+
+        <article class="card award a-lime reveal" data-cat="akademik">
+          <div class="award-top"><span class="year">2022</span><span class="medal">🥇</span></div>
+          <h3>YAPRESINDO</h3>
+          <p>Meraih medali emas dalam Olimpiade Bahasa Inggris.</p>
+        </article>
+      </div>
+
+      <div class="bento edu">
+        <div class="card white span-6 reveal">
+          <span class="year">2026 &ndash; Sekarang</span>
+          <h3 class="card-title">Universitas Tanjungpura</h3>
+          <p class="muted">S1 Sistem Informasi.<br>Kepanitiaan: INFEST 2027 (PDD)</p>
+        </div>
+        <div class="card white span-6 reveal">
+          <span class="year">2023 &ndash; 2026</span>
+          <h3 class="card-title">SMAN 5 Kota Jambi</h3>
+          <p class="muted">Jurusan Kesehatan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. RIWAYAT PARTISIPASI (OSPEK) ========== -->
+    <section id="participation" class="section">
+      <div class="sec-head">
+        <h2><span class="hl">Riwayat</span> Partisi</h2>
+        <div class="filters" id="tabs">
+          <button class="fchip active" data-tab="p1">Partisi 1</button>
+          <button class="fchip" data-tab="p2">Partisi 2</button>
+        </div>
+      </div>
+      <p class="sec-sub">Catatan materi dari kegiatan ospek yang aku ikuti. Klik &ldquo;Baca catatan&rdquo; untuk detailnya.</p>
+
+      <!-- PARTISI 1 -->
+      <div class="tab-panel bento" id="p1">
+        <article class="card blue span-6 reveal">
+          <span class="badge">Materi 1</span>
+          <h3 class="card-title">Tentang HMSI</h3>
+          <p class="speaker">🎤 Nabil Nur Fauzan &amp; Syukri</p>
+          <p>Himpunan Mahasiswa Sistem Informasi (HMSI) dibentuk pada 23 Juli 2016 sebagai wadah mahasiswa Sistem Informasi untuk berkomunikasi, berorganisasi, dan mengembangkan potensi diri.</p>
+          <details>
+            <summary>Baca catatan</summary>
+            <p><b>Peran HMSI:</b> menjadi sarana yang komunikatif dan akomodatif untuk kebutuhan mahasiswa, baik akademik maupun non-akademik. Lewat HMSI, mahasiswa mendapat informasi lomba, seminar, dan kegiatan mahasiswa lainnya.</p>
+            <p><b>Visi:</b> mewujudkan mahasiswa Sistem Informasi MIPA yang inovatif dan adaptif.</p>
+            <p>Visi ini mendorong mahasiswa mengembangkan kreativitas, menghasilkan ide baru, dan menyesuaikan diri dengan perkembangan teknologi serta lingkungan perkuliahan.</p>
+          </details>
+        </article>
+
+        <article class="card lime span-6 reveal">
+          <span class="badge">Materi 2</span>
+          <h3 class="card-title">Mengenal Sistem Informasi</h3>
+          <p class="speaker">🎤 Devi Gusmita, S.Kom., M.Kom.</p>
+          <p>Sistem Informasi menggabungkan tiga komponen utama: teknologi, manajemen, dan bisnis, untuk membantu organisasi menjalankan proses bisnisnya dengan lebih efektif.</p>
+          <details>
+            <summary>Baca catatan</summary>
+            <p>Mahasiswa Sistem Informasi tidak hanya perlu paham teknologi, tapi juga mampu berkomunikasi dan memahami kebutuhan organisasi.</p>
+            <p><b>Etika komunikasi di lingkungan kuliah:</b></p>
+            <ul>
+              <li><b>Menjaga kesopanan:</b> bahasa yang baik dan sopan saat menyampaikan pesan atau gagasan.</li>
+              <li><b>Memperhatikan waktu:</b> hubungi dosen atau pihak terkait pada jam kerja.</li>
+              <li><b>Menyampaikan tujuan dengan jelas:</b> kalimat terstruktur agar maksud mudah dipahami.</li>
+              <li><b>Menghargai lawan bicara:</b> dengarkan dan hargai pendapat orang lain.</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+
+      <!-- PARTISI 2 -->
+      <div class="tab-panel bento" id="p2" hidden>
+        <article class="card lime span-6 reveal">
+          <span class="badge">Materi 1</span>
+          <h3 class="card-title">Public Speaking</h3>
+          <p class="speaker">🎤 Irwansyah</p>
+          <p>Public speaking adalah kemampuan berbicara di depan umum untuk menyampaikan informasi, memberi pemahaman, dan memengaruhi pendengar lewat pesan yang disampaikan.</p>
+          <details>
+            <summary>Baca catatan</summary>
+            <p>Penting untuk presentasi, diskusi, organisasi, dan kegiatan akademik. Pembicara harus paham materi sekaligus mampu membangun komunikasi yang baik dengan audiens.</p>
+            <p><b>5 aspek penting:</b></p>
+            <ul>
+              <li><b>Penampilan:</b> rapi dan memberi kesan baik.</li>
+              <li><b>Tata bahasa:</b> jelas, terstruktur, mudah dipahami.</li>
+              <li><b>Kontak mata:</b> membangun interaksi dan menunjukkan percaya diri.</li>
+              <li><b>Gesture:</b> gerakan tubuh yang membantu memperjelas materi.</li>
+              <li><b>Kepercayaan diri:</b> berbicara tenang dan tidak terburu-buru.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="card blue span-6 reveal">
+          <span class="badge">Materi 2</span>
+          <h3 class="card-title">Psikologi &amp; Pengenalan Diri</h3>
+          <p class="speaker">🎤 Fitri</p>
+          <p>Menjaga kesehatan psikologis penting, terutama saat transisi dari SMA ke dunia kuliah yang menuntut kita lebih mandiri. Salah satu caranya lewat refleksi diri dengan Kompas Jiwa.</p>
+          <details>
+            <summary>Baca catatan</summary>
+            <p>Perubahan lingkungan, metode belajar, dan tanggung jawab bisa menimbulkan stres bila tidak dihadapi dengan baik. Karena itu mahasiswa perlu mengenali kondisi psikologis dan dirinya sendiri.</p>
+            <p><b>Kompas Jiwa (5 poin):</b></p>
+            <ul>
+              <li><b>Titik Balik:</b> peristiwa penting yang mengubah diri.</li>
+              <li><b>Modal Awal:</b> kemampuan dan hal positif yang sudah dimiliki.</li>
+              <li><b>Celah Pertumbuhan:</b> kekurangan atau hambatan yang perlu diperbaiki.</li>
+              <li><b>Potensi Diri:</b> kelebihan dan peluang untuk dikembangkan.</li>
+              <li><b>Arah Hidup:</b> tujuan, harapan, dan langkah ke depan.</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== 5. KARYA ========== -->
+    <section id="memory" class="section narrow">
+      <div class="sec-head">
+        <h2><span class="hl">Memory</span> <svg class="apple-inline" viewBox="0 0 100 100" aria-hidden="true"><use href="#apple"/></svg></h2>
+      </div>
+      <p class="sec-sub">Potongan momen dan kenangan yang ingin aku simpan.</p>
+
+      <div class="memory-grid">
+      <figure class="memory-item wide m-lime reveal" style="--ar: 3 / 2">
+        <span>Foto 1</span>
+        <img src="assets/memory-1.jpg" alt="Foto kenangan 1" loading="lazy" onerror="this.remove()">
+      </figure>
+      <figure class="memory-item m-blue reveal" style="--ar: 3 / 4; --pos: 50% 78%">
+        <span>Foto 3</span>
+        <img src="assets/memory-3.jpg" alt="Foto kenangan 3" loading="lazy" onerror="this.remove()">
+      </figure>
+      <figure class="memory-item m-lime reveal" style="--ar: 3 / 4">
+        <span>Foto 5</span>
+        <img src="assets/memory-5.jpg" alt="Foto kenangan 5" loading="lazy" onerror="this.remove()">
+      </figure>
+      <figure class="memory-item wide m-blue reveal" style="--ar: 3 / 2">
+        <span>Foto 2</span>
+        <img src="assets/memory-2.jpg" alt="Foto kenangan 2" loading="lazy" onerror="this.remove()">
+      </figure>
+      <figure class="memory-item m-blue reveal" style="--ar: 4 / 3">
+        <span>Foto 4</span>
+        <img src="assets/memory-4.jpg" alt="Foto kenangan 4" loading="lazy" onerror="this.remove()">
+      </figure>
+      <figure class="memory-item m-lime reveal" style="--ar: 4 / 3">
+        <span>Foto 7</span>
+        <img src="assets/memory-7.jpg" alt="Foto kenangan 7" loading="lazy" onerror="this.remove()">
+      </figure>
+      <figure class="memory-item wide m-lime reveal" style="--ar: 4 / 3">
+        <span>Foto 6</span>
+        <img src="assets/memory-6.jpg" alt="Foto kenangan 6" loading="lazy" onerror="this.remove()">
+      </figure>
+      </div>
+    </section>
+
+    <!-- ========== 6. KONTAK ========== -->
+    <section id="contact" class="section">
+      <div class="card blue contact reveal">
+        <div class="contact-text">
+          <h2>Mari <span class="lime-text">terhubung</span></h2>
+          <p>Hubungi aku lewat:</p>
+        </div>
+        <div class="chat-list">
+          <a class="chat" href="https://www.instagram.com/qirannie_?cnvx=dWs0a3Rrdjh4eGVu" target="_blank" rel="noopener">
+            <span class="avatar">IG</span>
+            <span class="chat-info"><b>Instagram</b><small>@qirannie_</small></span>
+            <span class="arrow">&rarr;</span>
+          </a>
+          <!-- Catatan: sebaiknya ganti dengan link profil GitHub-mu (https://github.com/usernamekamu) -->
+          <a class="chat" href="https://github.com/dashboard" target="_blank" rel="noopener">
+            <span class="avatar">GH</span>
+            <span class="chat-info"><b>GitHub</b><small>Lihat GitHub saya</small></span>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Qirani Siti Tri Hartini. Dibuat dengan HTML, CSS &amp; JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
